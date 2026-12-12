@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Читати: <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · Українська
+  Читати: <a href="README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · Українська · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a>
 </p>
 
 <p align="center">
@@ -16,11 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/310225"><img src="docs/trending-badge.png" alt="Репозиторій №1 у трендах тижня, 19–25 жовтня 2026, через trendshift.io" width="360"></a>
-</p>
-
-<p align="center">
-  <a href="docs/PRESS.md"><img src="docs/card.jpg" alt="398 моделей телевізорів · 104 бренди · 31 мова · лончер на 572 КБ. Про нас писали TechCrunch, TechRadar, Tom's Guide, Mashable, Android Authority, XDA, FlatpanelsHD, It's FOSS, Phandroid, GIGAZINE, Xataka, WinFuture, Frandroid, Macitynet, Techaeris, TechPP та ще 396 видань: 412 статей з 54 країн. Було: стандартний головний екран Google TV зі спонсорською рекламою. Стало: лончер Clean Your TV." width="800"></a>
+  <a href="docs/PRESS.md"><img src="docs/card.jpg" alt="548 моделей телевізорів · 149 брендів · 36 мов · лончер на 609 КБ. Про нас писали TechCrunch, TechRadar, Tom's Guide, Mashable, Android Authority, XDA, FlatpanelsHD, It's FOSS, Phandroid, GIGAZINE, Xataka, WinFuture, Frandroid, Macitynet, Techaeris, TechPP та ще 605 видань: 621 статей з 59 країн. Було: стандартний головний екран Google TV зі спонсорською рекламою. Стало: лончер Clean Your TV. Репозиторій №1 у трендах тижня, 19–25 жовтня 2026, через trendshift.io." width="800"></a>
 </p>
 
 ## З чого почати
@@ -29,7 +25,7 @@
 |---|---|
 | **Android TV або Google TV** | [Швидкий старт](#швидкий-старт): асистент із програмування зробить усе за приблизно п'ятнадцять хвилин. |
 | **Samsung, LG, Roku, Vizio або Hisense VIDAA** | [cleanyour.tv/not-android](https://cleanyour.tv/not-android): CleanYourTV там не працює, але стеження можна вимкнути пультом. |
-| **Лише телефон на Android** | Створений спільнотою [застосунок Clean Your TV](https://cleanyour.tv/app): без ноутбука й без агента. |
+| **Телефон або ноутбук, без агента** | Один із [застосунків спільноти](https://cleanyour.tv/app) для телефонів на Android, Mac і Windows від незалежних розробників. |
 | **Хочете спершу подивитися** | [Що ви отримаєте](#що-ви-отримаєте): знімки нового головного екрана. |
 
 **Офіційні посилання:** [cleanyour.tv](https://cleanyour.tv) і цей репозиторій. Інші домени з цією назвою,
@@ -64,7 +60,7 @@ CleanYourTV не публікує застосунків у жодному ма�
 |---|---|
 | **Комп'ютер** | Скористайтеся промптом з асистентом із програмування: три кроки нижче. |
 | **Комп'ютер без асистента** | Виконайте три кроки самі: команди є в розділі [Зробити вручну](#зробити-вручну). |
-| **Лише телефон на Android** | Скористайтеся створеним спільнотою [застосунком Clean Your TV](https://cleanyour.tv/app) від [@udhaykumarbala](https://github.com/udhaykumarbala): під'єднатися, проаналізувати, очистити — приблизно за п'ять хвилин. Без ноутбука й без агента. |
+| **Телефон або ноутбук, без асистента** | Оберіть один із [застосунків спільноти](https://cleanyour.tv/app): безкоштовні відкриті застосунки на основі цих списків телевізорів від незалежних розробників. |
 
 Три кроки нижче розраховані на асистента із програмування: комп'ютер має бути в тій самій мережі Wi-Fi, що
 й телевізор, із доступом до оболонки, а також мати Python 3, JDK версії від 17 до 22 та Android SDK
@@ -113,7 +109,7 @@ platform 34 із build-tools 34 (там асистент збирає лонче
 | ![Тема aurora: шпалери й тоновані пігулки, надіслані без перезбирання](themes/aurora/screenshot.jpg) | ![Шість стовпців і док на шість застосунків із config.json теми](themes/six-columns/screenshot.jpg) |
 | *Тема Aurora, надіслана через `tools/theme.sh`* | *Шість стовпців і док на шість застосунків, той самий лончер* |
 | ![Переміщення плитки: утримано OK, обрано «Перемістити», плитку підхоплено, решта притьмяніла](docs/tile-move.jpg) | ![Бібліотека застосунків: встановлені застосунки, одне натискання повертає застосунок на головний екран](docs/app-library.jpg) |
-| *З `tile_menu` утримайте OK на плитці, «Перемістити»: стрілки переносять її, «Назад» ставить на місце* | *Бібліотека застосунків: одне натискання повертає прибраний застосунок на головний екран* |
+| *Утримайте OK на плитці, «Перемістити»: стрілки переносять її, «Назад» ставить на місце* | *Бібліотека застосунків: одне натискання повертає прибраний застосунок на головний екран* |
 
 ## Підтримувані телевізори
 
@@ -122,7 +118,7 @@ platform 34 із build-tools 34 (там асистент збирає лонче
 | Платформа | Що працює |
 |---|---|
 | **Android TV, Google TV** | Прибирання зайвого і лончер. |
-| **Fire TV** | Лише частина з прибиранням, бо Fire OS не віддає головний екран сторонньому лончеру. А на Fire TV Box 2015 року (Fire OS 5) не працює й ця частина: будь-який шлях через `pm` відхиляється. |
+| **Fire TV** | Частина з прибиранням, бо Fire OS не віддає головний екран сторонньому лончеру. На Fire TV Stick 4K (AFTKM, Fire OS 8) лончер усе ж працює поверх головного екрана Amazon завдяки `stock_home_redirect`: див. [його список](examples/amazon-fire-tv-stick-4k-2023/debloat.txt). А на Fire TV Box 2015 року (Fire OS 5) не працює й ця частина: будь-який шлях через `pm` відхиляється. |
 | **Деякі TCL для ринку Китаю** | Вони відмовляються встановлювати будь-який лончер; у їхніх списках це зазначено в заголовку. |
 | **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | Не підтримуються (немає ADB). Натомість вимкніть стеження: [cleanyour.tv/not-android](https://cleanyour.tv/not-android). Дивіться [SHOWCASE.md](SHOWCASE.md#other-platforms-fire-tv-and-lg-webos) — там чотири порти для webOS, і [docs/devices/samsung-tizen.md](docs/devices/samsung-tizen.md) про те, що відповідає телевізор Samsung 2021 року через Wi-Fi (без ADB, тож без `pm disable-user`), якщо ви міркуєте над портом для Tizen. |
 
@@ -133,23 +129,26 @@ platform 34 із build-tools 34 (там асистент збирає лонче
 
 | | | | | | |
 |---|---|---|---|---|---|
-| [TCL](https://cleanyour.tv/tvs?q=TCL) · 80 | [Sony](https://cleanyour.tv/tvs?q=Sony) · 44 | [Xiaomi](https://cleanyour.tv/tvs?q=Xiaomi) · 37 | [Philips](https://cleanyour.tv/tvs?q=Philips) · 21 | [Skyworth](https://cleanyour.tv/tvs?q=Skyworth) · 15 | [Hisense](https://cleanyour.tv/tvs?q=Hisense) · 14 |
-| [Amazon Fire TV](https://cleanyour.tv/tvs?q=Amazon%20Fire%20TV) · 9 | [SHARP](https://cleanyour.tv/tvs?q=SHARP) · 9 | [BenQ](https://cleanyour.tv/tvs?q=BenQ) · 6 | [JVC](https://cleanyour.tv/tvs?q=JVC) · 6 | [Panasonic](https://cleanyour.tv/tvs?q=Panasonic) · 6 | [Haier](https://cleanyour.tv/tvs?q=Haier) · 5 |
-| [OnePlus](https://cleanyour.tv/tvs?q=OnePlus) · 4 | [Thomson](https://cleanyour.tv/tvs?q=Thomson) · 4 | [Toshiba](https://cleanyour.tv/tvs?q=Toshiba) · 4 | [Acer](https://cleanyour.tv/tvs?q=Acer) · 3 | [Google](https://cleanyour.tv/tvs?q=Google) · 3 | [Grundig](https://cleanyour.tv/tvs?q=Grundig) · 3 |
-| [Motorola](https://cleanyour.tv/tvs?q=Motorola) · 3 | [NVIDIA Shield](https://cleanyour.tv/tvs?q=NVIDIA%20Shield) · 3 | [RCA](https://cleanyour.tv/tvs?q=RCA) · 3 | [Redmi](https://cleanyour.tv/tvs?q=Redmi) · 3 | [Vu](https://cleanyour.tv/tvs?q=Vu) · 3 | [Artel](https://cleanyour.tv/tvs?q=Artel) · 2 |
-| [CHiQ](https://cleanyour.tv/tvs?q=CHiQ) · 2 | [EKO](https://cleanyour.tv/tvs?q=EKO) · 2 | [FFalcon](https://cleanyour.tv/tvs?q=FFalcon) · 2 | [Hitachi](https://cleanyour.tv/tvs?q=Hitachi) · 2 | [Insignia Fire TV](https://cleanyour.tv/tvs?q=Insignia%20Fire%20TV) · 2 | [Kalley](https://cleanyour.tv/tvs?q=Kalley) · 2 |
+| [TCL](https://cleanyour.tv/tvs?q=TCL) · 95 | [Sony](https://cleanyour.tv/tvs?q=Sony) · 54 | [Xiaomi](https://cleanyour.tv/tvs?q=Xiaomi) · 47 | [Philips](https://cleanyour.tv/tvs?q=Philips) · 27 | [Hisense](https://cleanyour.tv/tvs?q=Hisense) · 21 | [Skyworth](https://cleanyour.tv/tvs?q=Skyworth) · 20 |
+| [SHARP](https://cleanyour.tv/tvs?q=SHARP) · 12 | [Haier](https://cleanyour.tv/tvs?q=Haier) · 10 | [Amazon Fire TV](https://cleanyour.tv/tvs?q=Amazon%20Fire%20TV) · 9 | [BenQ](https://cleanyour.tv/tvs?q=BenQ) · 8 | [JVC](https://cleanyour.tv/tvs?q=JVC) · 8 | [Panasonic](https://cleanyour.tv/tvs?q=Panasonic) · 8 |
+| [Thomson](https://cleanyour.tv/tvs?q=Thomson) · 6 | [Toshiba](https://cleanyour.tv/tvs?q=Toshiba) · 6 | [Acer](https://cleanyour.tv/tvs?q=Acer) · 4 | [CHiQ](https://cleanyour.tv/tvs?q=CHiQ) · 4 | [Formovie](https://cleanyour.tv/tvs?q=Formovie) · 4 | [Nokia](https://cleanyour.tv/tvs?q=Nokia) · 4 |
+| [NVIDIA Shield](https://cleanyour.tv/tvs?q=NVIDIA%20Shield) · 4 | [OnePlus](https://cleanyour.tv/tvs?q=OnePlus) · 4 | [RockTek](https://cleanyour.tv/tvs?q=RockTek) · 4 | [Artel](https://cleanyour.tv/tvs?q=Artel) · 3 | [FFalcon](https://cleanyour.tv/tvs?q=FFalcon) · 3 | [Google](https://cleanyour.tv/tvs?q=Google) · 3 |
+| [Grundig](https://cleanyour.tv/tvs?q=Grundig) · 3 | [Master-G](https://cleanyour.tv/tvs?q=Master-G) · 3 | [Motorola](https://cleanyour.tv/tvs?q=Motorola) · 3 | [Noblex](https://cleanyour.tv/tvs?q=Noblex) · 3 | [onn](https://cleanyour.tv/tvs?q=onn) · 3 | [RCA](https://cleanyour.tv/tvs?q=RCA) · 3 |
 
 <details>
-<summary>+60 more brands and 14 projector brands</summary>
+<summary>+101 more brands and 18 projector brands</summary>
 
-**Kogan** 2 · **Master-G** 2 · **Nokia** 2 · **onn** 2 · **PRISM+** 2 · **RockTek** 2 · **Sankey** 2 · **Sber** 2 ·
-**Vidda** 2 ·
-AiPro2K · AIWA · AQUA · ASUS · Beko · Bell Canada · BGH · Caxium · Cecotec · Challenger · Compac · Dcolor · DEXP ·
-Dialog · DYON · Freebox · Hikeen · Home+ · Impex · INCLO · Karbonn · Koryo · KTC · Liberton · Lumio · LYNCAST ·
-Magyar Telekom · MECOOL · MTC · Next · Noblex · OK. · OPPO · Panavox · PEAQ · Polytron · PPTV · Prosonic · Salora ·
-SANYO · Seleco · Super General · Síragon · TD Systems · Tele System · TiVo · Tornado · Turkcell · Tuvio · Verizon ·
-Vision ·
-Alwtniet, Anker Nebula, BYINTEK, Epson, Formovie, Gadnic, HOTACK, HY320, JMGO, Magcubic, Portronics, Stellamore, Wanbo and XGIMI projectors
+**Redmi** 3 · **Sber** 3 · **Vidda** 3 · **Vu** 3 · **BTV** 2 · **Challenger** 2 · **DEXP** 2 · **EKO** 2 ·
+**Hitachi** 2 · **Homatics** 2 · **Insignia Fire TV** 2 · **Kalley** 2 · **KIVI** 2 · **Kogan** 2 · **Lumio** 2 ·
+**MECOOL** 2 · **Metz** 2 · **Next** 2 · **PRISM+** 2 · **Sankey** 2 · **Síragon** 2 · **TIM** 2 · **Verizon** 2 ·
+AiPro2K · AiPro4K · AIWA · AQUA · ASUS · Beko · Bell Canada · BGH · BPL · Caxium · Cecotec · Compac ·
+Continental Edison · Daewoo · Dcolor · Dialog · Durabrand · DYON · Element · ENGY · Essentiel b · Formuler · Freebox ·
+Glofiish · HAAM · Hikeen · Home+ · Impex · INCLO · Indurama · Jio · KAGIS · Karbonn · Kodak · Koryo · KTC · KUNFT ·
+Liberton · LYNCAST · Magyar Telekom · MarQ · MediaTek · MTC · OK. · OPPO · Panavox · PEAQ · Philco · Polytron · PPTV ·
+Prosonic · realme · Rockchip · Salora · SAMPO · SANYO · Seleco · Smarttech · STRONG · SunWind · Super General ·
+Supersonic · Tanix · TD Systems · Tele System · Tesla · TiVo · Tornado · Turbo-X · Turkcell · Tuvio · VISIO · Vision ·
+Vityas · Vivensis · VSTV · Walton · X.Vision ·
+Alwtniet, Anker Nebula, Aurzen, BYINTEK, Chihi, Dangbei, Epson, Gadnic, HOTACK, HY320, JMGO, Magcubic, Nonete, Portronics, Stellamore, Wanbo, WiMiUS and XGIMI projectors
 
 </details>
 
@@ -206,7 +205,7 @@ tools/theme.sh themes/aurora                                 # надіслат�
 | [`tools/flamechart.py`](tools/flamechart.py) | Малює діаграму полум'я «до/після» з цих трейсів — для pull request: одна смуга на потік на спільній шкалі часу, а робота, на яку спрямована зміна, — пурпуровим із підсумком. Необов'язково, як і інструменти трейсів. [Посібник](tools/flamechart.md). |
 | [`tools/screendiff.py`](tools/screendiff.py) | Порівнює знімки «до» і «після» попіксельно, ігноруючи годинник чи будь-що замасковане, і записує пару з розмитою назвою вашої мережі Wi-Fi. Необов'язково, як і інструменти трейсів. [Посібник](tools/screendiff.md). |
 | [`tools/race_calendar.py`](tools/race_calendar.py) | Записує календар Формули-1 цього сезону в тему для режиму гоночних вихідних, беручи дані з безкоштовного API Jolpica. |
-| [`launcher/build-and-install.sh`](launcher/build-and-install.sh) | Збирає зменшений реліз (близько 572 КБ), встановлює його, перемикає головний екран і відкочується, якщо той не став на нього. |
+| [`launcher/build-and-install.sh`](launcher/build-and-install.sh) | Збирає зменшений реліз (близько 609 КБ), встановлює його, перемикає головний екран і відкочується, якщо той не став на нього. |
 
 Скрипти ніколи не лишають телевізор без застосунку головного екрана: вони вимикають лише штатний лончер,
 який розпізнають, і пропускають застосунок головного екрана у списку, доки якийсь лончер не відповість на
@@ -272,7 +271,7 @@ Xiaomi (PatchWall). Передайте `STOCK_LAUNCHER=<package>` (`-StockLaunch
 
 ## Лончер
 
-Невеликий нативний головний екран для Android TV: **близько 572 КБ**, чистий Java, зібраний для телевізорів
+Невеликий нативний головний екран для Android TV: **близько 609 КБ**, чистий Java, зібраний для телевізорів
 із 1 ГБ оперативної пам'яті. Без розмиття, без відео, без дозволу на мережу, без фонових служб.
 **Телевізору** потрібен Android 8.0 (API 26) або новіший — це `minSdk` у
 [`launcher/app/build.gradle`](launcher/app/build.gradle); що лишається на старішому наборі, є в
@@ -282,10 +281,10 @@ Xiaomi (PatchWall). Передайте `STOCK_LAUNCHER=<package>` (`-StockLaunch
 |---|---|
 | **Налаштування** | Порядок дока, приховані застосунки, застосунок ефірного ТБ, від 4 до 7 плиток у рядку, зменшений рух. Усе в [`config.xml`](launcher/app/src/main/res/values/config.xml) |
 | **Налаштування на телевізорі** | Утримайте OK на «Налаштуваннях», щоб відкрити налаштування лончера. Необов'язковий `launcher_settings_button` робить так, що звичайне натискання відкриває їх одразу; налаштування телевізора лишаються на сторінці налаштувань і на своїй плитці |
-| **Теми** | Тло, шпалери й розкладка з `config.json`, надісланого через Wi-Fi, без перезбирання. У [`themes/`](themes/) постачається п'ятнадцять, включно з вбудованою `default/` |
-| **31 мова** | Дотримується мови телевізора, з повністю дзеркальним розкладом справа наліво для івриту |
+| **Теми** | Тло, шпалери й розкладка з `config.json`, надісланого через Wi-Fi, без перезбирання. У [`themes/`](themes/) постачається тридцять п'ять, включно з вбудованою `default/` |
+| **36 мов** | Дотримується мови телевізора, з повністю дзеркальним розкладом справа наліво для івриту |
 | **Бібліотека застосунків** | Необов'язково: перегляд усіх встановлених застосунків і додавання чи прибирання ярликів із головного екрана. Дивіться [посібник із бібліотеки застосунків](docs/app-library.md) |
-| **Меню плитки** | Необов'язково (`tile_menu`): утримайте OK на плитці для «Перемістити», «Прибрати з головного» та «Про застосунок». Вимкнено — утримання OK відкриває «Про застосунок» |
+| **Меню плитки** | Увімкнено за замовчуванням (`tile_menu`): утримайте OK на плитці для «Перемістити» та «Про застосунок», а з увімкненою бібліотекою застосунків — ще й «Прибрати з головного». Вимкнено — утримання OK відкриває «Про застосунок» |
 | **Картки-модулі** | Будь-який застосунок на телевізорі може запропонувати власну плитку; ви схвалюєте кожну один раз. Дивіться [`docs/modules.md`](docs/modules.md) |
 | **Додатки** | Необов'язкові застосунки, що під'єднуються як картки-модулі; лежать у [`addons/`](addons/) і ніколи не вбудовуються в лончер |
 | **Екран-заставка з годинником** | Годинник, що пливе над свіченням, щоб нічого не вигоріло |
@@ -348,10 +347,19 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 <details>
 <summary><b>Я не програмую і не маю ноутбука. Усе одно зможу?</b></summary>
 
-Так. [@udhaykumarbala](https://github.com/udhaykumarbala) створив безкоштовний відкритий [застосунок для
-телефона](https://cleanyour.tv/app) на Android, який робить те саме очищення через Wi-Fi: під'єднується до
-телевізора, спершу показує план, зберігає точку відкату і лише вимикає застосунки, тож усе можна повернути.
-Це розробка спільноти.
+Так. Незалежні розробники створили безкоштовні відкриті застосунки на основі списків CleanYourTV, які роблять те саме
+очищення через Wi-Fi без агента. Кожен спершу показує план, лише вимикає застосунки й може все повернути:
+
+| Застосунок | Для | Автор |
+|---|---|---|
+| [**CleanMyTV**](https://github.com/wingedpanther/cleanmytv) | Mac, Windows і Linux | [@wingedpanther](https://github.com/wingedpanther) |
+| [Tellyscope](https://github.com/man15h/tellyscope) | Телефон на Android | [@man15h](https://github.com/man15h) |
+| [Clean Your TV app](https://github.com/udhaykumarbala/cleanyourtv-app) | Телефон на Android | [@udhaykumarbala](https://github.com/udhaykumarbala) |
+| [TidyTV](https://github.com/jolan94/tidytv) | Телефон на Android, Google Play | [@jolan94](https://github.com/jolan94) |
+
+Ці застосунки — незалежні проєкти, не пов'язані з CleanYourTV чи його мейнтейнером і не схвалені ними; кожен
+надається «як є» за власною ліцензією. Про проблеми із застосунком повідомляйте в його репозиторії. Більше на
+[cleanyour.tv/app](https://cleanyour.tv/app).
 
 </details>
 
@@ -466,9 +474,9 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 учасників за перші чотири дні. До 19-го репозиторій називався tv-vibehack; старі посилання працюють.
 
 Через два тижні репозиторій став №1 у трендах GitHub за тиждень 19–25 жовтня: понад 46 тис. зірок і 5,7 тис.
-форків, 1,4 млн переглядів і 260 тис. клонів за 14 днів. Тепер списки охоплюють 398 моделей телевізорів від
-104 брендів. Публікації: 412 статей з 54 країн і 229 відео на YouTube та Bilibili, усе в [docs/PRESS.md](docs/PRESS.md)
-(станом на 30 жовтня 2026 року).
+форків, 1,4 млн переглядів і 260 тис. клонів за 14 днів. Станом на 20 листопада: 59 тис. зірок і 7,8 тис. форків. Тепер списки охоплюють 548 моделей телевізорів від
+149 брендів. Публікації: 621 статей з 59 країн і 944 відео на YouTube та Bilibili, усе в [docs/PRESS.md](docs/PRESS.md)
+(станом на 6 грудня 2026 року).
 
 ## Долучитися
 
@@ -480,7 +488,7 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 |---|---|
 | **Список прибирання для вашого телевізора** | Найкорисніше: наступна людина з такою моделлю пропускає відкриття. |
 | **Лончер і промпт** | Покращення лончера та точніші формулювання промпту теж вітаються. |
-| **Зробили щось поверх?** | Лончер, порт, тему: додайте до [SHOWCASE.md](SHOWCASE.md), де вже живуть сто шістдесят три проєкти, поділені на головні екрани, форки, додатки, інструменти та інші платформи, з покажчиком за брендами телевізорів. |
+| **Зробили щось поверх?** | Лончер, порт, тему: додайте до [SHOWCASE.md](SHOWCASE.md), де вже живуть 304 проєктів, поділених на головні екрани, форки, додатки, інструменти та інші платформи, з покажчиком за брендами телевізорів. |
 
 Люди, чия робота є в цьому репозиторії:
 
